@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<style>
+body {
+  background: url('shrekman.jpg');
+  background-size: 150px;
+  background-repeat: repeat;
+}
+#shrek {
+  width: 200px;
+  display: block;
+  margin: 20px auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+h1 {
+  font-family: Comic Sans MS;
+  color: lime;
+  text-shadow: 5px 5px hotpink;
+  font-size: 60px;
+  text-align: center;
+}
+#goofyBtn {
+  display: block;
+  margin: 40px auto;
+  padding: 20px 40px;
+  font-size: 40px;
+  background: hotpink;
+  color: yellow;
+  border: 10px dashed lime;
+  animation: shake 0.1s infinite;
+  cursor: pointer;
+}
+
+@keyframes shake {
+  0% { transform: translate(1px, 1px) rotate(0deg); }
+  50% { transform: translate(-1px, -2px) rotate(-1deg); }
+  100% { transform: translate(1px, 2px) rotate(1deg); }
+}
+
+body {
+  border: 20px solid;
+  animation: rainbow 1s infinite;
+}
+
+@keyframes rainbow {
+  0% { border-color: red; }
+  25% { border-color: yellow; }
+  50% { border-color: lime; }
+  75% { border-color: cyan; }
+  100% { border-color: magenta; }
+}
+</style>
+</head>
+<body>
+<img src="shrekman.jpg" id="shrek">
+<h1>SHREK IS LOVE, SHREK IS LIFE</h1>
+<button id="goofyBtn">CLICK ME PLS</button>
+
+
+<marquee>WELCOME TO THE MOST GOOFY WEBSITE EVEERERRER</marquee>
+<script>
+const sounds = [
+  "fart.mp3",
+  "Chipi Chipi Chapa Chapa.mp3",
+  "Get OUT!!.mp3",
+  "holy moly.mp3",
+  "Rizz.mp3",
+  "Vine Boom.mp3"
+];
+
+document.getElementById("goofyBtn").addEventListener("click", () => {
+  const randomSound = sounds[Math.floor(Math.random() * sounds.length)];
+  new Audio(randomSound).play();
+});
+</script>
+</body>
+</html>
